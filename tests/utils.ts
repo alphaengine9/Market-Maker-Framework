@@ -123,7 +123,7 @@ export function createTestData(defaults?: TestDataDefaults): TestData {
   const admin = Keypair.generate();
   const ammKey = PublicKey.findProgramAddressSync(
     [id.toBuffer()],
-    anchor.workspace.SolanaUniswapV2.programId
+    anchor.workspace.SolanaMarketMaker.programId
   )[0];
 
   // Making sure tokens are in the right order
@@ -144,7 +144,7 @@ export function createTestData(defaults?: TestDataDefaults): TestData {
       mintBKeypair.publicKey.toBuffer(),
       Buffer.from("authority"),
     ],
-    anchor.workspace.SolanaUniswapV2.programId
+    anchor.workspace.SolanaMarketMaker.programId
   )[0];
   const mintLiquidity = PublicKey.findProgramAddressSync(
     [
@@ -153,7 +153,7 @@ export function createTestData(defaults?: TestDataDefaults): TestData {
       mintBKeypair.publicKey.toBuffer(),
       Buffer.from("liquidity"),
     ],
-    anchor.workspace.SolanaUniswapV2.programId
+    anchor.workspace.SolanaMarketMaker.programId
   )[0];
   const poolKey = PublicKey.findProgramAddressSync(
     [
@@ -161,7 +161,7 @@ export function createTestData(defaults?: TestDataDefaults): TestData {
       mintAKeypair.publicKey.toBuffer(),
       mintBKeypair.publicKey.toBuffer(),
     ],
-    anchor.workspace.SolanaUniswapV2.programId
+    anchor.workspace.SolanaMarketMaker.programId
   )[0];
   return {
     id,

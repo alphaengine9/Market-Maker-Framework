@@ -1,9 +1,12 @@
 ## Overview
 
-This project implements a Uniswap V2-like Automated Market Maker (AMM) on Solana using the Anchor framework. It features:
+Solana DEX liquidity provider with auto rebalancing dashboard.
 
-- Creation of AMM configurations
-- Pool creation for token pairs
+This project implements a market maker solution on Solana using the Anchor framework, featuring:
+
+- Automated liquidity provision to DEX pools
+- Auto rebalancing mechanisms for optimal asset allocation
+- Pool management for token pairs
 - Liquidity provision and withdrawal
 - Token swapping with constant product formula
 - Fee mechanism for liquidity providers
@@ -27,15 +30,17 @@ The program uses the constant product formula (x * y = k) to determine swap amou
 ## Repo Structure
 
 This repo contains the Solana program source code and client-side program tests written in TypeScript.
-```.
+```
 ├── keys                 # Program keypairs
 ├── programs             # Solana program source code
-│   ├── src              # Program source folder
-│   │   ├── instructions # Contains all the program instructions
-│   │   ├── state        # Contains all the program accounts
-│   │   ├── constants.rs # Program shared constants
-│   │   ├── errors.rs    # Program custom errors
-│   │   ├── lib.rs       # Program entrypoint
+│   ├── solana-market-maker
+│   │   ├── src          # Program source folder
+│   │   │   ├── instructions # Contains all the program instructions
+│   │   │   ├── state        # Contains all the program accounts
+│   │   │   ├── constants.rs # Program shared constants
+│   │   │   ├── errors.rs    # Program custom errors
+│   │   │   └── lib.rs       # Program entrypoint
+│   │   └── Cargo.toml   # Program dependencies
 ├── tests                # TypeScript tests source folder
 ├── ...                  # Other misc. project config files
 └── README.md
@@ -60,7 +65,7 @@ This repo contains the Solana program source code and client-side program tests 
 ### Building:
 
 1. For building program, run `anchor build` or `anchor build --verifiable`
-2. Optional (Only for verifiable builds) - run `cp target/verifiable/solana_uniswap_v2.so target/deploy/solana_uniswap_v2.so`
+2. Optional (Only for verifiable builds) - run `cp target/verifiable/solana_market_maker.so target/deploy/solana_market_maker.so`
 
 ### Deployment:
 1. Set the Solana network using `solana config set --url localnet`
