@@ -1,16 +1,3 @@
-<div align="center">
-  <h1>Solana Uniswap V2 Program</h1>
-  <a href="#overview">Overview</a>
-  <span>&nbsp;&nbsp;•&nbsp;&nbsp;</span>
-  <a href="#repo-structure">Repo Structure</a>
-  <span>&nbsp;&nbsp;•&nbsp;&nbsp;</span>
-  <a href="#prerequisites">Prerequisites</a>
-  <span>&nbsp;&nbsp;•&nbsp;&nbsp;</span>
-  <a href="#development">Development</a>
-  <br />
-  <hr />
-</div>
-
 ## Overview
 
 This project implements a Uniswap V2-like Automated Market Maker (AMM) on Solana using the Anchor framework. It features:
@@ -81,7 +68,3 @@ This repo contains the Solana program source code and client-side program tests 
 
 ### Running Tests:
 - For tests, run `anchor run test`
-
-
-*Optionally if you are on VS Code, you can use `Tasks: Run Task` option and select `Solana Anchor Dev Pipeline` 
-<br> to build, deploy and run tests easily for faster local development. Source code is available [here](./.vscode/tasks.json).*
