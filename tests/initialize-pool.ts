@@ -1,7 +1,7 @@
 import * as anchor from "@project-serum/anchor";
 import { Program } from "@project-serum/anchor";
 import { PublicKey } from "@solana/web3.js";
-import { SolanaUniswapV2 } from "../target/types/solana_uniswap_v2";
+import { SolanaMarketMaker } from "../target/types/solana_market_maker";
 import { TestData, createTestData, expectRevert, mintingTokens } from "./utils";
 
 describe("Initialize pool", () => {
@@ -9,7 +9,7 @@ describe("Initialize pool", () => {
   const connection = provider.connection;
   anchor.setProvider(provider);
 
-  const program = anchor.workspace.SolanaUniswapV2 as Program<SolanaUniswapV2>;
+  const program = anchor.workspace.SolanaMarketMaker as Program<SolanaMarketMaker>;
 
   let values: TestData;
 

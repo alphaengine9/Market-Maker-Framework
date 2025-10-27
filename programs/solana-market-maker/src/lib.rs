@@ -10,7 +10,7 @@ use instructions::*;
 declare_id!("uni89rwTPZo2AV5jWCv5Jx4GNDWAqc54BePQKcttmUa");
 
 #[program]
-pub mod solana_uniswap_v2 {
+pub mod solana_market_maker {
     use super::*;
 
     pub fn initialize_amm(

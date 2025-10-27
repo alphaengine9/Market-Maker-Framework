@@ -1,6 +1,6 @@
 import * as anchor from "@project-serum/anchor";
 import { Program } from "@project-serum/anchor";
-import { SolanaUniswapV2 } from "../target/types/solana_uniswap_v2";
+import { SolanaMarketMaker } from "../target/types/solana_market_maker";
 import { expect } from "chai";
 import { TestData, createTestData, expectRevert, mintingTokens } from "./utils";
 import { BN } from "bn.js";
@@ -10,7 +10,7 @@ describe("Swap tokens", () => {
   const connection = provider.connection;
   anchor.setProvider(provider);
 
-  const program = anchor.workspace.SolanaUniswapV2 as Program<SolanaUniswapV2>;
+  const program = anchor.workspace.SolanaMarketMaker as Program<SolanaMarketMaker>;
 
   let values: TestData;
 

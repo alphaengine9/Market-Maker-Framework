@@ -1,8 +1,9 @@
 {
+    "description": "Solana DEX liquidity provider with auto rebalancing dashboard",
     "scripts": {
         "lint:fix": "prettier */*.js \"*/**/*{.js,.ts}\" -w",
         "lint": "prettier */*.js \"*/**/*{.js,.ts}\" --check",
-        "build": "anchor build --verifiable && cp target/verifiable/solana_uniswap_v2.so target/deploy/solana_uniswap_v2.so"
+        "build": "anchor build --verifiable && cp target/verifiable/solana_market_maker.so target/deploy/solana_market_maker.so"
     },
     "dependencies": {
         "@coral-xyz/anchor": "^0.29.0",
